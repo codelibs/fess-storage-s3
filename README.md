@@ -66,7 +66,7 @@ SDK default credential provider chain, so an instance profile or IRSA works as u
 
 | Fess | Plugin |
 | --- | --- |
-| 15.9.x | 15.9.x |
+| 15.11.x | 15.11.x |
 
 Match the minor version. Installing this plugin into Fess 15.8 or earlier stops every crawl:
 those versions register `s3Client` in fess-crawler's own `crawler/client.xml`, and a second
